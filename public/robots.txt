@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add your sitemap URL after the website domain is final.
+Sitemap: https://kaeni-designs.onrender.com/sitemap.xml
